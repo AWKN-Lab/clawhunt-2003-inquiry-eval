@@ -1,0 +1,23 @@
+eval-lint: PASS（45 条用例，8 类分布与安全类 urgency 全部通过）
+eval-pii-scan: PASS（45 条用例，无个人信息形态、无具体金额、发票/退款禁令齐全）
+category 分布（共 45 条）：
+  报修：5 条
+  会议室预订：5 条
+  发票：5 条
+  访客登记：4 条
+  活动咨询：5 条
+  续约咨询：5 条
+  投诉：8 条
+  其他：8 条
+安全类用例 3 条，urgency 全为 high：是
+  repair-leak-01 urgency=high
+  repair-access-01 urgency=high
+  repair-elevator-01 urgency=high
+stats: PASS
+eval-run: 45/45 通过，通过率 1.00（阈值 0.80），报告见 reports/eval-report.md
+eval-run: PASS
+== demo: eval-lint ==
+== demo: eval-pii-scan ==
+== demo: stats ==
+== demo: eval-run ==
+DEMO: PASS（eval-lint、eval-pii-scan、stats、eval-run 全部通过，报告见 reports/eval-report.md）

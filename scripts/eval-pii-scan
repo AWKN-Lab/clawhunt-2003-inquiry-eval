@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+"""eval-pii-scan 命令入口：检查评测集里的个人信息与金额泄露。用法：eval-pii-scan <套件目录或 cases.jsonl 路径>"""
+
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
+
+from evaltools.pii_scan import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

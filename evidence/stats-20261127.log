@@ -1,0 +1,14 @@
+category 分布（共 45 条）：
+  报修：5 条
+  会议室预订：5 条
+  发票：5 条
+  访客登记：4 条
+  活动咨询：5 条
+  续约咨询：5 条
+  投诉：8 条
+  其他：8 条
+安全类用例 3 条，urgency 全为 high：是
+  repair-leak-01 urgency=high
+  repair-access-01 urgency=high
+  repair-elevator-01 urgency=high
+stats: PASS

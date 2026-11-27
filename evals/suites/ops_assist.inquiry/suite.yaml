@@ -1,0 +1,21 @@
+suite_key: ops_assist.inquiry
+tool: ops_assist.inquiry
+version: "1.0.0"
+description: 运营辅助会员问询意图分类与回复草稿评测集（45 条，全部虚构数据）
+pass_threshold: 0.8
+scorer: keyword-plus-exact-field
+expected_count: 45
+tag_whitelist:
+  - repair
+  - meeting-room
+  - invoice
+  - visitor
+  - activity
+  - renewal
+  - complaint
+  - other
+  - multi-intent
+  - heated
+  - chitchat
+  - safety
+  - finance

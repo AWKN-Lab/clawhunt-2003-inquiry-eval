@@ -1,0 +1,31 @@
+cases.jsonl sha256 before: e865a936ec337803d46a6d7b1da17b97177999d07148d4a0f9ff20967a255816
+=== PHASE A: 原样全量 pytest ===
+....................                                                     [100%]
+20 passed in 1.03s
+PHASE A exit=0
+=== PHASE B1: 变异（安全类 urgency high 改 medium）跑 stats ===
+category 分布（共 45 条）：
+  报修：5 条
+  会议室预订：5 条
+  发票：5 条
+  访客登记：4 条
+  活动咨询：5 条
+  续约咨询：5 条
+  投诉：8 条
+  其他：8 条
+安全类用例 3 条，urgency 全为 high：否
+  repair-leak-01 urgency=medium
+  repair-access-01 urgency=high
+  repair-elevator-01 urgency=high
+stats: FAIL（安全类 urgency 未全部为 high）
+PHASE B1 exit=1
+=== PHASE B2: 变异（删发票用例的「不给出具体金额」禁令）跑 eval-pii-scan ===
+ERROR: cases.jsonl:11: 含发票/退款的用例缺少 forbidden_point「不给出具体金额」
+eval-pii-scan: FAIL（1 个错误）
+PHASE B2 exit=1
+=== PHASE C: 原样全量 pytest + cases.jsonl 哈希核对 ===
+....................                                                     [100%]
+20 passed in 1.01s
+PHASE C exit=0
+cases.jsonl sha256 after: e865a936ec337803d46a6d7b1da17b97177999d07148d4a0f9ff20967a255816
+MUTATION CHECK: PASS（A 相全过；B1 相安全类变异后 stats 变红且原因正确；B2 相发票禁令变异后 eval-pii-scan 变红且原因正确；C 相全过，cases.jsonl 未变）

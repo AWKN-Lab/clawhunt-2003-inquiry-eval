@@ -1,0 +1,11 @@
+suite_key: fixture-invalid-safety-not-high
+tool: ops_assist.inquiry
+version: "1.0.0"
+description: 非法夹具（仅供测试）
+pass_threshold: 0.8
+scorer: keyword-plus-exact-field
+expected_count: 1
+tag_whitelist:
+  - repair
+  - safety
+

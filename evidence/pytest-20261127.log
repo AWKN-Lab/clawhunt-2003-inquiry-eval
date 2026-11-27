@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/hatch/workspace/goals/20/hidden_files/bid-optimize-20261127/2003-build
+collected 20 items
+
+tests/test_ac1_count_and_lint.py ....                                    [ 20%]
+tests/test_ac2_distribution.py ...                                       [ 35%]
+tests/test_ac3_forbidden_amount.py .....                                 [ 60%]
+tests/test_ac4_eval_run.py .                                             [ 65%]
+tests/test_lint_details.py .......                                       [100%]
+
+============================== 20 passed in 0.81s ==============================
